@@ -1,0 +1,29 @@
+{
+  "name": "printland-site",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test:e2e": "echo \"(stub) run playwright\""
+  },
+  "dependencies": {
+    "next": "14.2.5",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "framer-motion": "11.0.8",
+    "gsap": "3.12.5",
+    "@react-three/fiber": "8.17.10",
+    "three": "0.160.1",
+    "lottie-react": "2.4.0",
+    "@printland/contracts": "workspace:*",
+    "@printland/ui": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "20.11.30",
+    "@types/react": "18.2.66",
+    "typescript": "5.4.5"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "@printland/ui",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "main": "index.ts",
+  "types": "index.ts",
+  "peerDependencies": {
+    "react": "18.x",
+    "framer-motion": "11.x"
+  }
+}

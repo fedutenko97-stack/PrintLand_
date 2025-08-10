@@ -1,0 +1,14 @@
+{
+  "name": "printland-api",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start:dev": "node --watch dist/main.js",
+    "build": "echo \"(stub) build nest\"",
+    "test": "echo \"(stub) add jest\""
+  },
+  "dependencies": {
+    "@printland/contracts": "workspace:*"
+  }
+}

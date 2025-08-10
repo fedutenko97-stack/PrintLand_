@@ -1,0 +1,11 @@
+{
+  "_id": "prod_demo",
+  "slug": "demo",
+  "locale": "uk",
+  "name": "Наклейки з вибірковим UV",
+  "description": "Преміальні наклейки з UV-лаком та фольгою. Висока стійкість та яскравий ефект.",
+  "images": [
+    "/images/placeholder.jpg"
+  ],
+  "priceFrom": 499
+}
